@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# VS Code
+.vscode/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Local SQLite database (розкоментуй, якщо НЕ хочеш пушити саму базу на GitHub)
+# tasks.db
+
+# OS files
+.DS_Store
+Thumbs.db
